@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin:86px 0px 0px 86px;
+    font-family: 'poppins',sans-serif;
+    background: linear-gradient(to right, white 45%, rgb(210, 210, 210) 0% );
+   
+}
+h2{
+      color:#3751FE;
+      font-size:30px;
+    }
+
+header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   margin-right:100px;
+}
+nav a {
+    margin: 0 50px;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+ nav a:hover {
+    border-bottom: 3px solid blue;
+}
+main {
+    margin-top: 80px;
+}
+h1{
+    color:#3751FE;
+    margin-right:60%;
+    font-size:36px;
+}
+#welcome{
+    padding:20px 0px 0px 0px;
+}
+h3 {
+    color:purple;
+    padding:20px 0px;
+}
+.login{
+    display:flex;
+    flex-direction:column;
+    padding:10px 10px;
+    width:475px;
+    border:1px solid lightgray;
+    
+}
+.login:hover {
+    border-left:3px solid rgb(58, 58, 252);
+}
+.options
+{
+  display:flex;
+  flex-direction:row;
+  margin:20px 0px 10px 30px;
+  
+}
+#pass {
+    text-decoration: none;
+    border:transparent;
+    background:transparent;
+    margin-left:220px;
+    color:gray;
+}
+#pass:hover {
+    color:blue;
+    cursor:pointer;
+    text-decoration: underline;
+}
+.but{
+    display:flex;
+    flex-direction:row;
+   margin-top:40px;
+   margin-bottom:40px;
+}
+#a{
+    padding:10px 20px;
+    color:white;
+    background:blue;
+    border:transparent;
+    box-shadow: 0px 2px  5px gray;
+    border-radius:1px;
+    
+}
+#b{
+    padding:10px 20px;
+    margin-left:70px;
+    background:transparent;
+    border-color:blue;
+    color:blue;
+    border-radius:2px;
+}
+
+.social 
+{
+    display:flex;
+    flex-direction:row;
+}
+#c{
+    color:gray;
+    padding:10px;
+}
+
+.ss{
+    margin-right:15px;
+    margin-left:55px;
+    color:blue;
+    font-weight:bold;
+    background:transparent;
+    border:transparent;
+}
+.float {
+  position: absolute;
+  top: 150px;
+  right: 100px;
+  width: 600px;
+  left: auto;
+  bottom: auto;
+}
